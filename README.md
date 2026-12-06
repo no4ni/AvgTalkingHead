@@ -9,6 +9,8 @@ Audio-driven talking head video synthesis (`256x256` & `512x512`) powered by mul
 | :---: | :---: |
 | ![Mode 1 256x256](examples/preview_mode1_256.png) | ![Mode 2 512x512](examples/preview_mode2_512.png) |
 
+[Пример видео](https://rutube.ru/video/748eba88a3192ca572f178703f277134/)
+
 ## Features
 
 - **Two Rendering Modes (`--mode 1 | 2 | both`)**:
