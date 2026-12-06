@@ -1,0 +1,19 @@
+{
+  "crop_size": 256,
+  "landmarks": 468,
+  "q_dtype": "uint8",
+  "q_bytes": 936,
+  "audio_window_ms": 100,
+  "audio_sample_rate": 16000,
+  "audio_channels": 1,
+  "audio_emb_dim": 40,
+  "knn_k": 10,
+  "softmax_tau": 0.1,
+  "temporal_alpha": 0.85,
+  "video_fps": 25,
+  "paths": {
+    "raw": "data/raw",
+    "groups": "data/groups",
+    "index": "data/index"
+  }
+}

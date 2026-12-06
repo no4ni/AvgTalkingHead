@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.bak*
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.wav
+*.mp3
+data/*.db
+!data/.gitkeep
+models/*.task
+models/*.tflite
+.audio_cache/
+.DS_Store
+Thumbs.db
