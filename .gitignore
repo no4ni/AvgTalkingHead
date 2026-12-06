@@ -11,6 +11,7 @@ data/*.db
 !data/.gitkeep
 models/*.task
 models/*.tflite
+models/*.onnx
 .audio_cache/
 .DS_Store
 Thumbs.db
